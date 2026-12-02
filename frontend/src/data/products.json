@@ -1,0 +1,403 @@
+
+[
+  {
+    "id": "1",
+    "name": "RO Water Purifier",
+    "category": "Purifiers",
+    "price": 12999,
+    "dealerPrice": 10999,
+    "image": "https://images.pexels.com/photos/31944365/pexels-photo-31944365.jpeg"
+  },
+  {
+    "id": "2",
+    "name": "UV Water Purifier",
+    "category": "Purifiers",
+    "price": 8999,
+    "dealerPrice": 7499,
+    "image": "https://images.pexels.com/photos/31925631/pexels-photo-31925631.jpeg"
+  },
+  {
+    "id": "3",
+    "name": "RO+UV Water Purifier",
+    "category": "Purifiers",
+    "price": 14999,
+    "dealerPrice": 12799,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "4",
+    "name": "RO+UV+UF Water Purifier",
+    "category": "Purifiers",
+    "price": 16999,
+    "dealerPrice": 14499,
+    "image": "https://images.pexels.com/photos/31944365/pexels-photo-31944365.jpeg"
+  },
+  {
+    "id": "5",
+    "name": "Copper RO Water Purifier",
+    "category": "Purifiers",
+    "price": 15999,
+    "dealerPrice": 13599,
+    "image": "https://images.pexels.com/photos/31925631/pexels-photo-31925631.jpeg"
+  },
+  {
+    "id": "6",
+    "name": "Alkaline Water Purifier",
+    "category": "Purifiers",
+    "price": 18999,
+    "dealerPrice": 16199,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "7",
+    "name": "Under Sink RO Purifier",
+    "category": "Purifiers",
+    "price": 13999,
+    "dealerPrice": 11899,
+    "image": "https://images.pexels.com/photos/31944365/pexels-photo-31944365.jpeg"
+  },
+  {
+    "id": "8",
+    "name": "Wall Mount RO Purifier",
+    "category": "Purifiers",
+    "price": 11999,
+    "dealerPrice": 10199,
+    "image": "https://images.pexels.com/photos/31925631/pexels-photo-31925631.jpeg"
+  },
+  {
+    "id": "9",
+    "name": "Commercial RO Purifier",
+    "category": "Purifiers",
+    "price": 24999,
+    "dealerPrice": 21249,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "10",
+    "name": "Table Top Water Purifier",
+    "category": "Purifiers",
+    "price": 7499,
+    "dealerPrice": 6374,
+    "image": "https://images.pexels.com/photos/31944365/pexels-photo-31944365.jpeg"
+  },
+  {
+    "id": "11",
+    "name": "Mineral Water Purifier",
+    "category": "Purifiers",
+    "price": 17999,
+    "dealerPrice": 15299,
+    "image": "https://images.pexels.com/photos/31925631/pexels-photo-31925631.jpeg"
+  },
+  {
+    "id": "12",
+    "name": "Smart Digital Water Purifier",
+    "category": "Purifiers",
+    "price": 19999,
+    "dealerPrice": 16999,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "13",
+    "name": "Hot and Cold Water Dispenser",
+    "category": "Dispensers",
+    "price": 8999,
+    "dealerPrice": 7649,
+    "image": "https://images.pexels.com/photos/7845036/pexels-photo-7845036.jpeg"
+  },
+  {
+    "id": "14",
+    "name": "Bottom Loading Water Dispenser",
+    "category": "Dispensers",
+    "price": 11999,
+    "dealerPrice": 10199,
+    "image": "https://images.pexels.com/photos/18720050/pexels-photo-18720050.jpeg"
+  },
+  {
+    "id": "15",
+    "name": "Table Top Water Dispenser",
+    "category": "Dispensers",
+    "price": 3999,
+    "dealerPrice": 3399,
+    "image": "https://images.pexels.com/photos/7845036/pexels-photo-7845036.jpeg"
+  },
+  {
+    "id": "16",
+    "name": "Stainless Steel Water Dispenser",
+    "category": "Dispensers",
+    "price": 9999,
+    "dealerPrice": 8499,
+    "image": "https://images.pexels.com/photos/18720050/pexels-photo-18720050.jpeg"
+  },
+  {
+    "id": "17",
+    "name": "Electric Water Cooler",
+    "category": "Dispensers",
+    "price": 14999,
+    "dealerPrice": 12749,
+    "image": "https://images.pexels.com/photos/7845036/pexels-photo-7845036.jpeg"
+  },
+  {
+    "id": "18",
+    "name": "Manual Water Dispenser",
+    "category": "Dispensers",
+    "price": 799,
+    "dealerPrice": 679,
+    "image": "https://images.pexels.com/photos/17679555/pexels-photo-17679555.jpeg"
+  },
+  {
+    "id": "19",
+    "name": "Commercial Water Dispenser",
+    "category": "Dispensers",
+    "price": 18999,
+    "dealerPrice": 16149,
+    "image": "https://images.pexels.com/photos/18720050/pexels-photo-18720050.jpeg"
+  },
+  {
+    "id": "20",
+    "name": "Bottle Top Water Dispenser",
+    "category": "Dispensers",
+    "price": 1299,
+    "dealerPrice": 1104,
+    "image": "https://images.pexels.com/photos/17679555/pexels-photo-17679555.jpeg"
+  },
+  {
+    "id": "21",
+    "name": "RO Booster Pump",
+    "category": "Pumps",
+    "price": 2499,
+    "dealerPrice": 2124,
+    "image": "https://images.pexels.com/photos/31355851/pexels-photo-31355851.jpeg"
+  },
+  {
+    "id": "22",
+    "name": "High Pressure Water Pump",
+    "category": "Pumps",
+    "price": 3299,
+    "dealerPrice": 2804,
+    "image": "https://images.pexels.com/photos/38360727/pexels-photo-38360727.jpeg"
+  },
+  {
+    "id": "23",
+    "name": "RO Diaphragm Pump",
+    "category": "Pumps",
+    "price": 1899,
+    "dealerPrice": 1614,
+    "image": "https://images.pexels.com/photos/31355851/pexels-photo-31355851.jpeg"
+  },
+  {
+    "id": "24",
+    "name": "Self Priming Water Pump",
+    "category": "Pumps",
+    "price": 2799,
+    "dealerPrice": 2379,
+    "image": "https://images.pexels.com/photos/38360727/pexels-photo-38360727.jpeg"
+  },
+  {
+    "id": "25",
+    "name": "Booster Pump 100 GPD",
+    "category": "Pumps",
+    "price": 2199,
+    "dealerPrice": 1870,
+    "image": "https://images.pexels.com/photos/31355851/pexels-photo-31355851.jpeg"
+  },
+  {
+    "id": "26",
+    "name": "Booster Pump 75 GPD",
+    "category": "Pumps",
+    "price": 1799,
+    "dealerPrice": 1529,
+    "image": "https://images.pexels.com/photos/38360727/pexels-photo-38360727.jpeg"
+  },
+  {
+    "id": "27",
+    "name": "Domestic Water Motor Pump",
+    "category": "Pumps",
+    "price": 3599,
+    "dealerPrice": 3059,
+    "image": "https://images.pexels.com/photos/31355851/pexels-photo-31355851.jpeg"
+  },
+  {
+    "id": "28",
+    "name": "Commercial Water Pump",
+    "category": "Pumps",
+    "price": 5999,
+    "dealerPrice": 5099,
+    "image": "https://images.pexels.com/photos/38360727/pexels-photo-38360727.jpeg"
+  },
+  {
+    "id": "29",
+    "name": "RO Membrane Filter",
+    "category": "Filters",
+    "price": 1999,
+    "dealerPrice": 1699,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "30",
+    "name": "Sediment Filter Cartridge",
+    "category": "Filters",
+    "price": 499,
+    "dealerPrice": 424,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "31",
+    "name": "Carbon Filter Cartridge",
+    "category": "Filters",
+    "price": 699,
+    "dealerPrice": 594,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "32",
+    "name": "UF Filter Cartridge",
+    "category": "Filters",
+    "price": 899,
+    "dealerPrice": 764,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "33",
+    "name": "UV Filter Cartridge",
+    "category": "Filters",
+    "price": 1199,
+    "dealerPrice": 1019,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "34",
+    "name": "Inline Post Carbon Filter",
+    "category": "Filters",
+    "price": 599,
+    "dealerPrice": 509,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "35",
+    "name": "Alkaline Filter Cartridge",
+    "category": "Filters",
+    "price": 999,
+    "dealerPrice": 849,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "36",
+    "name": "Mineral Filter Cartridge",
+    "category": "Filters",
+    "price": 899,
+    "dealerPrice": 764,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "37",
+    "name": "Iron Removal Filter",
+    "category": "Filters",
+    "price": 1499,
+    "dealerPrice": 1274,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "38",
+    "name": "Complete RO Filter Set",
+    "category": "Filters",
+    "price": 1499,
+    "dealerPrice": 1274,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "39",
+    "name": "RO Water Storage Tank",
+    "category": "Spares",
+    "price": 1299,
+    "dealerPrice": 1104,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "40",
+    "name": "RO Faucet Tap",
+    "category": "Spares",
+    "price": 299,
+    "dealerPrice": 254,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "41",
+    "name": "RO Pipe Set",
+    "category": "Spares",
+    "price": 199,
+    "dealerPrice": 169,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "42",
+    "name": "RO Filter Housing",
+    "category": "Spares",
+    "price": 399,
+    "dealerPrice": 339,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "43",
+    "name": "RO Power Supply Adapter",
+    "category": "Spares",
+    "price": 599,
+    "dealerPrice": 509,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "44",
+    "name": "RO Solenoid Valve",
+    "category": "Spares",
+    "price": 349,
+    "dealerPrice": 297,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "45",
+    "name": "RO Flow Restrictor",
+    "category": "Spares",
+    "price": 149,
+    "dealerPrice": 127,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "46",
+    "name": "RO Float Valve",
+    "category": "Spares",
+    "price": 249,
+    "dealerPrice": 212,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "47",
+    "name": "RO Membrane Housing",
+    "category": "Spares",
+    "price": 499,
+    "dealerPrice": 424,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "48",
+    "name": "RO Pressure Switch",
+    "category": "Spares",
+    "price": 299,
+    "dealerPrice": 254,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  },
+  {
+    "id": "49",
+    "name": "RO UV Lamp",
+    "category": "Spares",
+    "price": 799,
+    "dealerPrice": 679,
+    "image": "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg"
+  },
+  {
+    "id": "50",
+    "name": "RO Connector Kit",
+    "category": "Spares",
+    "price": 199,
+    "dealerPrice": 169,
+    "image": "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg"
+  }
+]
